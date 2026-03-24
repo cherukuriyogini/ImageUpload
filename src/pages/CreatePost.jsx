@@ -9,7 +9,7 @@ const CreatePost = () => {
 
   return (
     <div style={{ padding: "20px" }}>
-      <h2>Create Post</h2>
+      <h2>Create Post And Update</h2>
       <ImageUpload onUpload={handleUpload} />
     </div>
   );
